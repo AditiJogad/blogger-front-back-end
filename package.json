@@ -1,0 +1,15 @@
+{
+  "name": "blogger-platform",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Full-stack blogging platform workspace.",
+  "scripts": {
+    "db:up": "docker compose up -d mongo",
+    "db:down": "docker compose down",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "start": "npm --prefix backend start",
+    "frontend": "npm --prefix frontend start",
+    "dev": "npm --prefix backend run dev",
+    "check": "npm --prefix backend run check"
+  }
+}
